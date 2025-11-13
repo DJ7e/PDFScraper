@@ -1,0 +1,255 @@
+[
+    [
+        [
+            "",
+            "7.01.153",
+            "",
+            "",
+            "Adipose-Derived Stem Cells in Autologous Fat Grafting to the Breast",
+            ""
+        ],
+        [
+            "Original Policy Date: December 1, 2016 Effective Date: March 1, 2025",
+            null,
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            "Section: 7.0 Surgery Page: Page 1 of 10",
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "Type",
+            "",
+            "",
+            "Code",
+            "",
+            "",
+            "Description",
+            ""
+        ],
+        [
+            "CPT\u00ae",
+            null,
+            null,
+            "15769",
+            null,
+            null,
+            "Grafting of autologous soft tissue, other, harvested by direct excision\n(e.g., fat, dermis, fascia)",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "15771",
+            null,
+            null,
+            "Grafting of autologous fat harvested by liposuction technique to trunk,\nbreasts, scalp, arms, and/or legs; 50 cc or less injectate",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "15772",
+            null,
+            null,
+            "Grafting of autologous fat harvested by liposuction technique to trunk,\nbreasts, scalp, arms, and/or legs; each additional 50 cc injectate, or part\nthereof (List separately in addition to code for primary procedure)",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "19380",
+            null,
+            null,
+            "Revision of reconstructed breast (e.g., significant removal of tissue, re-\nadvancement and/or re-inset of flaps in autologous reconstruction or\nsignificant capsular revision combined with soft tissue excision in\nimplant-based reconstruction)",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "19499",
+            null,
+            null,
+            "Unlisted procedure, breast",
+            null,
+            null
+        ],
+        [
+            "",
+            "HCPCS",
+            "",
+            "None",
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "Effective Date",
+            "",
+            "",
+            "Action",
+            ""
+        ],
+        [
+            "12/01/2016",
+            null,
+            null,
+            "BCBSA Medical Policy adoption",
+            null,
+            null
+        ],
+        [
+            "11/01/2017",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "03/01/2018",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "03/01/2019",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "03/01/2020",
+            null,
+            null,
+            "Coding update",
+            null,
+            null
+        ],
+        [
+            "04/01/2020",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "01/01/2021",
+            null,
+            null,
+            "Coding update",
+            null,
+            null
+        ],
+        [
+            "03/01/2021",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "03/01/2022",
+            null,
+            null,
+            "Annual review. No change to policy statement. Policy guidelines and literature\nreview updated.",
+            null,
+            null
+        ],
+        [
+            "03/01/2023",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "03/01/2024",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "03/01/2025",
+            null,
+            null,
+            "Annual review. No change to policy statement. Policy guidelines and literature\nreview updated.",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "POLICY STATEMENT",
+            null,
+            null,
+            null,
+            null,
+            null,
+            ""
+        ],
+        [
+            null,
+            "",
+            "(No changes)",
+            null,
+            null,
+            null,
+            "",
+            null
+        ],
+        [
+            "",
+            "BEFORE",
+            null,
+            "",
+            "",
+            "AFTER",
+            null,
+            ""
+        ],
+        [
+            "Adipose-Derived Stem Cells in Autologous Fat Grafting to the Breast\n7.01.153\nPolicy Statement:\nI. The use of adipose-derived stem cells in autologous fat grafting to\nthe breast is considered investigational.",
+            null,
+            null,
+            null,
+            "Adipose-Derived Stem Cells in Autologous Fat Grafting to the Breast\n7.01.153\nPolicy Statement:\nI. The use of adipose-derived stem cells in autologous fat grafting to\nthe breast is considered investigational.",
+            null,
+            null,
+            null
+        ]
+    ]
+]

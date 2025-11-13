@@ -1,0 +1,2755 @@
+[
+    [
+        [
+            "7.01.154",
+            "",
+            "",
+            "Ablation of Peripheral Nerves to Treat Pain"
+        ],
+        [
+            "Original Policy Date: March 1, 2016 Effective Date: November 1, 2025",
+            null,
+            null,
+            null
+        ],
+        [
+            "Section: 7.0 Surgery Page: Page 1 of 34",
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "SInergy\u00ae/Baylis Pain",
+            "Kimberly-Clark/Baylis",
+            "K053082",
+            "2005",
+            "GXD"
+        ],
+        [
+            "Management Probe",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "iovera\u00b0",
+            "Pacira (formerly",
+            "K133453",
+            "2014",
+            "GXH"
+        ],
+        [
+            "",
+            "Myoscience)",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "COOLIEF\u00ae Cooled RF",
+            "Avanos (formerly",
+            "K163461",
+            "2017",
+            "GXI"
+        ],
+        [
+            "Probe",
+            "Halyard Health)",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Intracept Intraosseous",
+            "Relievant Medsystems,",
+            "K222281",
+            "2022",
+            "GXI"
+        ],
+        [
+            "Nerve Ablation System",
+            "Inc",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Standard RFA",
+            "Electrode tip provides",
+            "70 \u2013 90\u00b0 C",
+            "Longer term pain relief but with more"
+        ],
+        [
+            "",
+            "thermal energy for 90 \u2013 130",
+            "",
+            "adjacent thermal tissue injury and"
+        ],
+        [
+            null,
+            "seconds",
+            null,
+            "limitation in size and shape of lesion."
+        ]
+    ],
+    [
+        [
+            "Cooled RFA",
+            "Water circulates through RF",
+            "60\u00b0 C",
+            "Larger lesion with limited thermal injury"
+        ],
+        [
+            "",
+            "electrode to cool the tip",
+            "",
+            "to tissue. Longer term pain relief."
+        ]
+    ],
+    [
+        [
+            "Chen et al",
+            "1966 - 2019",
+            "7",
+            "Individuals with OA",
+            "NR (24 to 151)",
+            "RCT",
+            "up to 12"
+        ],
+        [
+            "(2021)5,",
+            "",
+            "",
+            "of the knee who",
+            "",
+            "",
+            "months"
+        ],
+        [
+            "",
+            null,
+            null,
+            "were treated with",
+            null,
+            null,
+            ""
+        ],
+        [
+            null,
+            null,
+            null,
+            "RFA or C-RFA",
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Wu et al",
+            "Database",
+            "21",
+            "Individuals with OA",
+            "1818 (24 to 260)",
+            "RCT",
+            "6 months"
+        ],
+        [
+            "(2022)14,",
+            "inception - 2021",
+            "",
+            "of the knee who",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            null,
+            "were treated with",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "RFA, C-RFA,",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "pulsed",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "radiofrequency, bi-",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "polar RFA, IAA,",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "IAD, IAPRP, IAHA,",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "intra-articular",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "erythropoietin,",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "IACS, NSAIDs, or",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "exercise",
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Choi et al",
+            "38",
+            "GN",
+            "Yes",
+            "RFA",
+            "Sham",
+            "3",
+            "\u26ab",
+            "\u26ab",
+            "\u26ab"
+        ],
+        [
+            "(2011)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Rahimzadeh",
+            "50",
+            "IA",
+            "No",
+            "PRF",
+            "IA Sham",
+            "3",
+            "",
+            "\u26ab",
+            "\u26ab"
+        ],
+        [
+            "et al (2014)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            null,
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Yang et al",
+            "62",
+            "GN",
+            "No",
+            "RFA",
+            "IA Hyaluronic",
+            "3",
+            "",
+            "\u26ab",
+            ""
+        ],
+        [
+            "(2015)",
+            "",
+            "",
+            "",
+            "",
+            "Acid",
+            "months",
+            null,
+            "",
+            null
+        ]
+    ],
+    [
+        [
+            "Sari et al",
+            "50",
+            "GN",
+            "NR",
+            "RFA",
+            "Ultrasound",
+            "3",
+            "",
+            "",
+            "\u26ab"
+        ],
+        [
+            "(2016)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            null,
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "Gulec et al",
+            "100",
+            "IA",
+            "NR",
+            "PRF",
+            "Monopolar RFA",
+            "3",
+            "",
+            "",
+            "\u26ab"
+        ],
+        [
+            "(2017)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            null,
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "Sari et al",
+            "73",
+            "GN",
+            "No",
+            "RFA",
+            "IA Steroid",
+            "3",
+            "\u26ab",
+            "\u26ab",
+            "\u26ab"
+        ],
+        [
+            "(2018)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "El-Hakeim et",
+            "60",
+            "GN",
+            "No",
+            "RFA",
+            "Acetaminophen",
+            "6",
+            "\u26ab",
+            "\u26ab",
+            "\u26ab"
+        ],
+        [
+            "al (2018)",
+            "",
+            "",
+            "",
+            "",
+            "and NSAIDs",
+            "months",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Ray et al",
+            "24",
+            "GN",
+            "Yes",
+            "RFA",
+            "IA Hyaluronic",
+            "3",
+            "\u26ab",
+            "",
+            "\u26ab"
+        ],
+        [
+            "(2018)",
+            "",
+            "",
+            "",
+            "",
+            "Acid",
+            "months",
+            "",
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "Davis et al",
+            "151",
+            "GN",
+            "NR",
+            "C-RFA",
+            "IACS",
+            "12",
+            "",
+            "",
+            "\u26ab"
+        ],
+        [
+            "(2019)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            null,
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "Kumaran et",
+            "30",
+            "IA",
+            "No",
+            "RFA",
+            "Sham",
+            "3",
+            "",
+            "\u26ab",
+            ""
+        ],
+        [
+            "al (2019)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            null,
+            "",
+            null
+        ]
+    ],
+    [
+        [
+            "Han et al",
+            "62",
+            "GN",
+            "NR",
+            "C-RFA",
+            "Exercise",
+            "6",
+            "",
+            "",
+            "\u26ab"
+        ],
+        [
+            "(2020)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            null,
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "Santana et al",
+            "216",
+            "GN",
+            "NR",
+            "PRF",
+            "IA Hyaluronic",
+            "12",
+            "",
+            "",
+            "\u26ab"
+        ],
+        [
+            "(2022)",
+            "",
+            "",
+            "",
+            "",
+            "Acid",
+            "months",
+            null,
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "Abdelraheem",
+            "200",
+            "GN",
+            "NR",
+            "PRF",
+            "IA-PRP",
+            "12",
+            "",
+            "",
+            "\u26ab"
+        ],
+        [
+            "et al (2021)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            null,
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "Roberta et al",
+            "20",
+            "SN",
+            "NR",
+            "PRF",
+            "Placebo",
+            "6",
+            "",
+            "",
+            "\u26ab"
+        ],
+        [
+            "(2021)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "months",
+            null,
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "",
+            "",
+            "",
+            "",
+            "Active",
+            "Comparator"
+        ]
+    ],
+    [
+        [
+            "Elawamy et al (2021)18,",
+            "Egypt",
+            "2",
+            "200 individuals with",
+            "Pulsed RFA with",
+            "Single intra-"
+        ],
+        [
+            "",
+            "",
+            "",
+            "knee OA grade III or IV",
+            "identification of the",
+            "articular"
+        ],
+        [
+            null,
+            null,
+            null,
+            "refractory to",
+            "genicular nerves based on",
+            "platelet rich"
+        ],
+        [
+            null,
+            null,
+            null,
+            "conservative",
+            "proximity to the arteries by",
+            "plasma (n=100)"
+        ],
+        [
+            null,
+            null,
+            null,
+            "management",
+            "ultrasound and sensory",
+            ""
+        ],
+        [
+            null,
+            null,
+            null,
+            "",
+            "stimulation (n=100)",
+            null
+        ]
+    ],
+    [
+        [
+            "Ma et al (2024)20,",
+            "China",
+            "1",
+            "112 individuals older",
+            "RFA of the genicular",
+            "Nerve block"
+        ],
+        [
+            "",
+            "",
+            "",
+            "than 50 years of age",
+            "nerves with ultrasound",
+            "(n=56)"
+        ],
+        [
+            null,
+            null,
+            null,
+            "with chronic knee joint",
+            "guidance plus nerve",
+            ""
+        ],
+        [
+            null,
+            null,
+            null,
+            "pain (grade III or IV",
+            "block(n=56)",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "and NRS \u22654) for more",
+            "",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "than 6 months",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "1 Month",
+            "3 Months",
+            "6 Months",
+            "Responders",
+            "Mean Oxford",
+            "Global"
+        ],
+        [
+            null,
+            "",
+            "",
+            "",
+            "at 6",
+            "Knee Score",
+            "Perceived"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "Months, %a",
+            "at 6 Months",
+            "Effect at 6"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "",
+            "(SD)",
+            "Months, %"
+        ]
+    ],
+    [
+        [
+            "",
+            "3 Days",
+            "6 Months",
+            "12 Months",
+            "3 Days",
+            "6 Months",
+            "12 Months"
+        ]
+    ],
+    [
+        [
+            "RFA",
+            "3.38",
+            "2.41 (1.06)",
+            "3.12 (1.03)",
+            "78.1 (7.5)",
+            "68.3 (6.6)",
+            "84.6 (4.3)"
+        ],
+        [
+            null,
+            "(1.02",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "p-value",
+            "<.05",
+            "<.05",
+            "<.05",
+            "<.05",
+            "<.05",
+            "<.05"
+        ]
+    ],
+    [
+        [
+            "",
+            "1 Week",
+            "6 Months",
+            "12 Months",
+            "1 Week",
+            "6 Months",
+            "12 Months"
+        ]
+    ],
+    [
+        [
+            "RFA",
+            "3",
+            "5",
+            "5",
+            "5",
+            "4",
+            "NR"
+        ]
+    ],
+    [
+        [
+            "p-value",
+            "NR",
+            "NR",
+            "NR",
+            "NR",
+            "NR",
+            ""
+        ]
+    ],
+    [
+        [
+            "",
+            "1 Month",
+            "6 Months",
+            "12 Months",
+            "1 Month",
+            "6 Months",
+            "12 Months"
+        ]
+    ],
+    [
+        [
+            "RFA",
+            "3.0 (2.3)",
+            "3.3 (2.7)",
+            "3.2 (2.6)",
+            "63.6 (51.8)",
+            "74.6 (50.3)",
+            "67.1 (51.9)"
+        ]
+    ],
+    [
+        [
+            "p-value",
+            ".15",
+            ".29",
+            ".73",
+            ".78",
+            ".81",
+            ".70"
+        ]
+    ],
+    [
+        [
+            "",
+            "1 Month",
+            "3 Months",
+            "6 Months",
+            "1 Month",
+            "3 Months",
+            "6 Months"
+        ]
+    ],
+    [
+        [
+            "RFA + block",
+            "2.67",
+            "3.18 (1.09)",
+            "3.27 (1.06)",
+            "34.69 (3.54)",
+            "36.09 (3.36)",
+            "37.25 (4.35)"
+        ],
+        [
+            null,
+            "(1.22)",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "p-value",
+            "<.01",
+            "<.01",
+            "<.01",
+            "<.01",
+            "<.01",
+            "<.01"
+        ]
+    ],
+    [
+        [
+            "",
+            "6",
+            "12",
+            "24 Months",
+            "6 Months",
+            "12 Months",
+            "24 Months"
+        ],
+        [
+            null,
+            "Months",
+            "Months",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "RFA",
+            "1.89",
+            "4.73 (2.63)",
+            "6.06 (2.01)",
+            "17.72 (4.00)",
+            "32.89 (6.53)",
+            "40.18 (9.91)"
+        ],
+        [
+            null,
+            "(0.94)",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "p-value",
+            ".599",
+            "<.05",
+            "<.05",
+            "<.05",
+            "<.05",
+            "<.05"
+        ]
+    ],
+    [
+        [
+            "",
+            "At 12\nMonths",
+            "At 18\nMonths",
+            "At 24\nMonths",
+            "Responders\nat 18\nMonths, %a",
+            "Oxford",
+            "Oxford Knee"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Knee Score",
+            "Score at 24"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "at 18",
+            "Months (SD)"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Months",
+            ""
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "(SD)",
+            null
+        ]
+    ],
+    [
+        [
+            "n (randomized and crossover)",
+            "30",
+            "25",
+            "18",
+            "25",
+            "25",
+            "18"
+        ]
+    ],
+    [
+        [
+            "",
+            "At 12\nMonths",
+            "At 18\nMonths",
+            "At 24\nMonths",
+            "Responders\nat 24\nMonths, %a",
+            "WOMAC",
+            "WOMAC Score"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Score at 18",
+            "at 24 Months"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Months",
+            "(SD)"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "(SD)",
+            ""
+        ]
+    ],
+    [
+        [
+            "n (randomized and crossover)",
+            "32",
+            "32",
+            "27",
+            "27",
+            "32",
+            "27"
+        ]
+    ],
+    [
+        [
+            "Xiao et al",
+            "4. Study",
+            "",
+            "2. Efficacy of a single",
+            "",
+            ""
+        ],
+        [
+            "(2018)12,",
+            "population was",
+            null,
+            "injection of hyaluronic acid",
+            null,
+            null
+        ],
+        [
+            "",
+            "not selected by a",
+            null,
+            "as an active comparator is",
+            null,
+            null
+        ],
+        [
+            null,
+            "positive response",
+            null,
+            "not supported by evidence",
+            null,
+            null
+        ],
+        [
+            null,
+            "to a nerve block",
+            null,
+            "",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Malaithong",
+            "",
+            "1. Both groups",
+            "",
+            "",
+            ""
+        ],
+        [
+            "et al",
+            null,
+            "received analgesic",
+            null,
+            null,
+            null
+        ],
+        [
+            "(2022) 19,",
+            null,
+            "therapy, but these",
+            null,
+            null,
+            null
+        ],
+        [
+            "",
+            null,
+            "were not recorded",
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Anwar et al",
+            "",
+            "1. Both groups",
+            "2. Efficacy of a single",
+            "",
+            ""
+        ],
+        [
+            "(2025) 21,",
+            null,
+            "received analgesic",
+            "injection of platelet-rich",
+            null,
+            null
+        ],
+        [
+            "",
+            null,
+            "therapy, but these",
+            "plasma as an active",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "were not recorded",
+            "comparator is not",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "",
+            "supported by evidence",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Xiao et al (2018)12,",
+            "2. Allocation",
+            "",
+            "1. Study population",
+            "",
+            "1. Power",
+            "2. The study"
+        ],
+        [
+            "",
+            "concealment",
+            "",
+            "was not blinded to",
+            null,
+            "calculations were",
+            "did not use"
+        ],
+        [
+            null,
+            "not",
+            null,
+            "treatment",
+            null,
+            "not reported",
+            "a"
+        ],
+        [
+            null,
+            "described",
+            null,
+            "assignment, which",
+            null,
+            "",
+            "repeated-"
+        ],
+        [
+            null,
+            "",
+            null,
+            "might have affected",
+            null,
+            null,
+            "measures"
+        ],
+        [
+            null,
+            null,
+            null,
+            "subjective scores",
+            null,
+            null,
+            "test for the"
+        ],
+        [
+            null,
+            null,
+            null,
+            "",
+            null,
+            null,
+            "different"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "time points."
+        ]
+    ],
+    [
+        [
+            "Malaithong et al",
+            "2. Allocation",
+            "",
+            "",
+            "",
+            "4. Power",
+            ""
+        ],
+        [
+            "(2022)19,",
+            "concealment",
+            null,
+            null,
+            null,
+            "calculations may",
+            null
+        ],
+        [
+            "",
+            "not",
+            null,
+            null,
+            null,
+            "have",
+            null
+        ],
+        [
+            null,
+            "described",
+            null,
+            null,
+            null,
+            "underestimated the",
+            null
+        ],
+        [
+            null,
+            "",
+            null,
+            null,
+            null,
+            "number of patients",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "needed to recruit;",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "effect size based on",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "older study",
+            null
+        ]
+    ],
+    [
+        [
+            "Anwar et al (2025) 21,",
+            "",
+            "1. Study",
+            "",
+            "",
+            "1. Power",
+            ""
+        ],
+        [
+            "",
+            null,
+            "population",
+            null,
+            null,
+            "calculations were",
+            null
+        ],
+        [
+            null,
+            null,
+            "was not",
+            null,
+            null,
+            "not reported",
+            null
+        ],
+        [
+            null,
+            null,
+            "blinded to",
+            null,
+            null,
+            "",
+            null
+        ],
+        [
+            null,
+            null,
+            "treatment",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "assignment,",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "which",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "might have",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "affected",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "subjective",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "scores",
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Kapural\net al\n(2022)22,",
+            "Retrospective",
+            "U.S.",
+            "2013-",
+            "340 consecutive individuals with",
+            "C-RFA of",
+            "Conventional",
+            "1 year"
+        ],
+        [
+            null,
+            "",
+            null,
+            "2019",
+            "chronic knee pain who had either",
+            "the",
+            "RFA of the",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "",
+            "C-RFA or conventional RFA at a",
+            "genicular",
+            "genicular",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "single center. Median VAS pain",
+            "nerves",
+            "nerves under",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "prior to treatment was 8 prior to",
+            "under",
+            "fluoroscopic",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "nerve block.",
+            "fluoroscopic",
+            "guidance",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "",
+            "guidance",
+            "following",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "following",
+            "geniculate",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "geniculate",
+            "block (n=170)",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "block",
+            "",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "(n=170)",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Kapural",
+            "340",
+            "340",
+            "340",
+            "340",
+            "340",
+            "340"
+        ],
+        [
+            "et al",
+            null,
+            "",
+            null,
+            "",
+            "",
+            null
+        ],
+        [
+            "(2022)22,",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "RFA",
+            "8.3 \u00b1 1.4",
+            "5.07 \u00b1 2.8;",
+            "2.6 mos",
+            "35 (20.6%)",
+            "15 (8.8%)",
+            "Mean 48.6mg at BL;"
+        ],
+        [
+            "(n=170)",
+            "",
+            "p=.001",
+            "",
+            "",
+            "",
+            "41.5 \u00b1 20 mg OME at 12 mos f/u;"
+        ],
+        [
+            "",
+            null,
+            "",
+            null,
+            null,
+            null,
+            "p=.054"
+        ]
+    ],
+    [
+        [
+            "",
+            "Treatment",
+            "Treatment",
+            "Treatment",
+            "Mean Change",
+            "Mean",
+            "Mean Change in NRS Pain"
+        ],
+        [
+            null,
+            "Success,",
+            "Success,",
+            "Success, %",
+            "in NRS Pain",
+            "Change in",
+            "Score (95% CI) at 12 mo"
+        ],
+        [
+            null,
+            "% (95%",
+            "% (95%",
+            "(95% CI) at 6",
+            "Score (95% CI)",
+            "NRS Pain",
+            ""
+        ],
+        [
+            null,
+            "CI) at 1 mo",
+            "CI) at 3",
+            "mo",
+            "at 3 mo",
+            "Score",
+            null
+        ],
+        [
+            null,
+            "",
+            "mo",
+            "",
+            "",
+            "(95% CI) at",
+            null
+        ],
+        [
+            null,
+            null,
+            "",
+            null,
+            null,
+            "6 mo",
+            null
+        ]
+    ],
+    [
+        [
+            "C-RFA",
+            "43 (34 to",
+            "55 (45 to",
+            "59 (49 to 68)",
+            "-1.14 (-2.2 to -",
+            "-0.83 (-2.1",
+            "1 (-2 to 4)"
+        ],
+        [
+            "(n=104)",
+            "53)",
+            "64)",
+            "",
+            "0.1)",
+            "to 0.4)",
+            ""
+        ]
+    ],
+    [
+        [
+            "Diff; p-",
+            ".01",
+            "<.001",
+            "<0.01",
+            ".18",
+            ".68",
+            ".22"
+        ],
+        [
+            "value",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Active",
+            "Comparator"
+        ]
+    ],
+    [
+        [
+            "Mihalko et",
+            "U.S.",
+            "1",
+            "2017-",
+            "124 individuals with severe knee\nOA who were scheduled to under\nTKA",
+            "n=62 cryoneurolysis\ntargeting the superficial\ngenicular nerves (ISN\nand AFCN) 3 to 7 days\nprior to TKA",
+            "n=62"
+        ],
+        [
+            "al (2021)26,",
+            "",
+            "",
+            "2019",
+            null,
+            null,
+            "standard of"
+        ],
+        [
+            "",
+            null,
+            null,
+            "",
+            null,
+            null,
+            "care prior to"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "TKA"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            ""
+        ]
+    ],
+    [
+        [
+            "",
+            "Pain at 30",
+            "Total at 30",
+            "At 60 Days",
+            "At 90 Days",
+            "At 30 Days",
+            "",
+            "At 90 Days"
+        ],
+        [
+            null,
+            "Days",
+            "Days",
+            "",
+            "",
+            null,
+            "At 60 Days",
+            null
+        ]
+    ],
+    [
+        [
+            "N",
+            "180",
+            "180",
+            "180",
+            "180",
+            "180",
+            "180",
+            "180"
+        ]
+    ],
+    [
+        [
+            "Sham",
+            "-9.54 (1.63)",
+            "-48.26 (7.51)",
+            "-56.28",
+            "-56.51 (7.60)",
+            "-27.83 (3.68)",
+            "-32.44",
+            "-31.58 (3.86)"
+        ],
+        [
+            "",
+            "",
+            "",
+            "(7.58)",
+            "",
+            null,
+            "(3.73)",
+            null
+        ]
+    ],
+    [
+        [
+            "p",
+            ".004",
+            ".001",
+            ".036a",
+            ".011",
+            "",
+            "",
+            ".183"
+        ]
+    ],
+    [
+        [
+            "N",
+            "48",
+            "48",
+            "48",
+            "48",
+            "48",
+            "48",
+            "48"
+        ]
+    ],
+    [
+        [
+            "Standard of",
+            "5.9 (0.6)",
+            "3.4 (0.4)",
+            "19 (40%)",
+            "1.6 (2.0)",
+            "2.3 (2)",
+            "7.7",
+            "14.1"
+        ],
+        [
+            "care",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "p",
+            ".0186",
+            ".0234",
+            ".006",
+            ".068",
+            ".0256",
+            "<.0001",
+            "<.0001"
+        ]
+    ],
+    [
+        [
+            "N",
+            "84",
+            "58",
+            "68",
+            "63",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Sham,",
+            "\u22121.4 [\u22121.9 to",
+            "\u22121.5 [\u22122.1 to",
+            "\u22121.4 [\u22122.0",
+            "\u22121.2 [\u22121.8 to",
+            "",
+            "",
+            ""
+        ],
+        [
+            "predicted",
+            "\u22120.8]",
+            "\u22120.9]",
+            "to \u22120.8]",
+            "\u22120.6",
+            null,
+            null,
+            null
+        ],
+        [
+            "difference",
+            "",
+            "",
+            "",
+            "",
+            null,
+            null,
+            null
+        ],
+        [
+            "over time [95%",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            "CI]",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "p",
+            ".198",
+            ".064",
+            ".009",
+            ".111",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Radnovich",
+            "4. A more relevant",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "et al",
+            "population would be",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            "(2017)25,",
+            "individuals with moderate-",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            "",
+            "to-severe knee",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            "osteoarthritis",
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Nygaard",
+            "",
+            "",
+            "",
+            "2. GLA:D program was managed by",
+            ""
+        ],
+        [
+            "et al",
+            null,
+            null,
+            null,
+            "external physiotherapists",
+            null
+        ],
+        [
+            "(2025) 27,",
+            null,
+            null,
+            null,
+            "at specialized GLA:D clinics",
+            null
+        ]
+    ],
+    [
+        [
+            "Radnovich et",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2. Unclear whether data were"
+        ],
+        [
+            "al (2017)25,",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "modeled for each time point"
+        ],
+        [
+            "",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "independently or longitudinally"
+        ]
+    ],
+    [
+        [
+            "Nygaard et al",
+            "",
+            "",
+            "",
+            "1. Study was",
+            "",
+            ""
+        ],
+        [
+            "(2025) 27,",
+            null,
+            null,
+            null,
+            "performed",
+            null,
+            null
+        ],
+        [
+            "",
+            null,
+            null,
+            null,
+            "during a period",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "with COVID-19,",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "and some",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "uncertainty",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "and data loss",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "occured",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Lung et",
+            "Retrospective",
+            "U.S.",
+            "2013-",
+            "57 individuals with OA planning",
+            "Cryoneurolysis",
+            "Conventional",
+            "1 year"
+        ],
+        [
+            "al",
+            "",
+            "",
+            "2019",
+            "to undergo TKA who had pre-",
+            "delivered by",
+            "TKA without",
+            ""
+        ],
+        [
+            "(2022)28,",
+            null,
+            null,
+            "",
+            "TKA cryoneurolysis of ISN or",
+            "iovera",
+            "cryoneurolysis",
+            null
+        ],
+        [
+            "",
+            null,
+            null,
+            null,
+            "AFCN nerves compared",
+            "handheld",
+            "(n=28)",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "matched individuals with OA",
+            "device of the",
+            "",
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "from the same center who",
+            "ISN or AFCN",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "received TKA.",
+            "nerves (n=29)",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Lung et al",
+            "57",
+            "57",
+            "57",
+            "57",
+            "57",
+            "57"
+        ],
+        [
+            "(2022)28,",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Standard TKA",
+            "25.7 (22.1)",
+            "11.1 (9.6)",
+            "2.5 (18.2)",
+            "4 (7.8)",
+            "3.5 (6.8)",
+            "-3.8 (6.2)"
+        ],
+        [
+            "(n=28)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Mont et al",
+            "Pain",
+            "Overall",
+            "Function",
+            "",
+            "",
+            ""
+        ],
+        [
+            "(2024)29,",
+            "Response",
+            "Opioid Use",
+            "Response",
+            null,
+            null,
+            null
+        ],
+        [
+            "",
+            "through 6",
+            "through 6",
+            "through 6 mosb,",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            "mosa, (%)",
+            "mos (%)",
+            "(%)",
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Standard TKA",
+            "62.2",
+            "62.8",
+            "87.3",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Active",
+            "Comparator"
+        ]
+    ],
+    [
+        [
+            "Landsman",
+            "U.S.",
+            "Multicenter",
+            "NR",
+            "17 individuals failed",
+            "RFA procedure,",
+            "Sham with all"
+        ],
+        [
+            "et al",
+            "",
+            "",
+            "",
+            "at least 3 prior types",
+            "including",
+            "aspects of the RFA"
+        ],
+        [
+            "(2013)33,",
+            null,
+            null,
+            null,
+            "of treatments, pain",
+            "stimulation of",
+            "procedure, except"
+        ],
+        [
+            "",
+            null,
+            null,
+            null,
+            "for >3 mo, and VAS",
+            "sensory nerves in an",
+            "delivery of"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "score \u22655",
+            "awake patient",
+            "RF energy at the"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            "",
+            "",
+            "final step"
+        ]
+    ],
+    [
+        [
+            "",
+            "At 12 Weeks",
+            "At 12 Weeks",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "n",
+            "36",
+            "36",
+            "",
+            "36"
+        ]
+    ],
+    [
+        [
+            "Sham (SD)",
+            "6.13 (1.75)",
+            "6.09 (1.70)",
+            "",
+            "60.05 (11.38)"
+        ]
+    ],
+    [
+        [
+            "Landsman et al (2013)33,",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "RFA",
+            "5.0",
+            "4.06",
+            "5.33",
+            ""
+        ]
+    ],
+    [
+        [
+            "p",
+            ".30",
+            ".047",
+            ".048",
+            ""
+        ]
+    ],
+    [
+        [
+            "Wu et al (2017)32,",
+            "3. Study did not",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "report a minimum",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            "VAS for inclusion",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            "criteria",
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Wu et al",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "(2017)32,",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Ongoing",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "NCT02915120",
+            "Ultrasound-Guided Pulsed Radiofrequency Of The Genicular",
+            "142",
+            "Dec 2024"
+        ],
+        [
+            "",
+            "Nerves In The Treatment Of Patients With Osteoarthritis Knee Pain:",
+            "",
+            ""
+        ],
+        [
+            null,
+            "Randomized, Double-Blind, Placebo-Controlled Trial",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "NCT05840276",
+            "Cryoneurolysis Prior to Total Knee Arthroplasty for the",
+            "100",
+            "Aug 2025"
+        ],
+        [
+            "",
+            "Management of Postoperative Pain; A Randomized, Sham-",
+            "",
+            ""
+        ],
+        [
+            null,
+            "controlled, Trial",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Unpublished",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "",
+            "Type",
+            "",
+            "",
+            "Code",
+            "",
+            "",
+            "Description",
+            ""
+        ],
+        [
+            "CPT\u00ae",
+            null,
+            null,
+            "64454",
+            null,
+            null,
+            "Injection(s), anesthetic agent(s) and/or steroid; genicular nerve\nbranches, including imaging guidance, when performed",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "64624",
+            null,
+            null,
+            "Destruction by neurolytic agent, genicular nerve branches including\nimaging guidance, when performed",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "64640",
+            null,
+            null,
+            "Destruction by neurolytic agent; other peripheral nerve or branch",
+            null,
+            null
+        ],
+        [
+            "HCPCS",
+            null,
+            null,
+            "C9808",
+            null,
+            null,
+            "Nerve cryoablation probe (e.g., cryoICE, cryoSPHERE, cryoSPHERE MAX,\ncryo2), including probe and all disposable system components,\nnonopioid medical device (must be a qualifying Medicare nonopioid\nmedical device for postsurgical pain relief in accordance with Section\n4135 of the CAA, 2023) (Code effective 1/1/2025)",
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            "C9809",
+            null,
+            null,
+            "Cryoablation needle (e.g., iovera system), including needle/tip and all\ndisposable system components, nonopioid medical device (must be a\nqualifying Medicare nonopioid medical device for postsurgical pain relief\nin accordance with Section 4135 of the CAA, 2023) (Code effective\n1/1/2025)",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "Effective Date",
+            "",
+            "",
+            "Action",
+            ""
+        ],
+        [
+            "03/01/2016",
+            null,
+            null,
+            "BCBSA Medical Policy adoption",
+            null,
+            null
+        ],
+        [
+            "06/01/2017",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "11/01/2017",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "11/01/2018",
+            null,
+            null,
+            "Policy title change from Radiofrequency Ablation of Peripheral Nerves to Treat\nPain.\nPolicy revision without position change.",
+            null,
+            null
+        ],
+        [
+            "11/01/2019",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "03/01/2020",
+            null,
+            null,
+            "Coding update",
+            null,
+            null
+        ],
+        [
+            "11/01/2020",
+            null,
+            null,
+            "Annual review. Policy statement and literature updated.",
+            null,
+            null
+        ],
+        [
+            "11/01/2021",
+            null,
+            null,
+            "Annual review. No change to policy statement. Policy guidelines and literature\nupdated.",
+            null,
+            null
+        ],
+        [
+            "11/01/2022",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "11/01/2023",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "11/01/2024",
+            null,
+            null,
+            "Annual review. No change to policy statement. Policy guidelines and literature\nreview updated.",
+            null,
+            null
+        ],
+        [
+            "02/01/2025",
+            null,
+            null,
+            "Coding update",
+            null,
+            null
+        ],
+        [
+            "11/01/2025",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "POLICY STATEMENT\n(No changes)",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            "",
+            "(No changes)",
+            null,
+            null,
+            null
+        ],
+        [
+            "",
+            "BEFORE",
+            null,
+            "",
+            "",
+            "AFTER"
+        ],
+        [
+            null,
+            "",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            "Ablation of Peripheral Nerves to Treat Pain 7.01.154\nPolicy Statement:\nI. Radiofrequency ablation (RFA) of peripheral nerves to treat pain\nassociated with knee osteoarthritis or plantar fasciitis is\nconsidered investigational.\nII. Cryoneurolysis of peripheral nerves to treat pain associated with\nknee osteoarthritis or total knee arthroplasty is\nconsidered investigational.\nIII. Radiofrequency ablation or cryoneurolysis of peripheral nerves to\ntreat pain associated with occipital neuralgia or cervicogenic\nheadache is considered investigational.\nIV. Ablation of peripheral nerves to treat pain is\nconsidered investigational in all other conditions, with the exception\nof facet joint pain.",
+            null,
+            null,
+            null,
+            "Ablation of Peripheral Nerves to Treat Pain 7.01.154\nPolicy Statement:\nI. Radiofrequency ablation (RFA) of peripheral nerves to treat pain\nassociated with knee osteoarthritis or plantar fasciitis is\nconsidered investigational.\nII. Cryoneurolysis of peripheral nerves to treat pain associated with\nknee osteoarthritis or total knee arthroplasty is\nconsidered investigational.\nIII. Radiofrequency ablation or cryoneurolysis of peripheral nerves to\ntreat pain associated with occipital neuralgia or cervicogenic\nheadache is considered investigational.\nIV. Ablation of peripheral nerves to treat pain is\nconsidered investigational in all other conditions, with the exception\nof facet joint pain.",
+            null
+        ]
+    ]
+]

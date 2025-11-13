@@ -1,0 +1,549 @@
+[
+    [
+        [
+            "2.01.73",
+            "",
+            "",
+            "Actigraphy"
+        ],
+        [
+            "Original Policy Date: June 26, 2009 Effective Date: August 1, 2025",
+            null,
+            null,
+            null
+        ],
+        [
+            "Section: 2.0 Medicine Page: Page 1 of 19",
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "",
+            "",
+            "",
+            "Active",
+            "Comparator"
+        ]
+    ],
+    [
+        [
+            "Meltzer et al (2016)3,",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Sleep-onset latency, min",
+            "18.1 (18.8)",
+            "20.3 (23.0)",
+            "2.16 (-1.7 to 6.0)",
+            ".02"
+        ]
+    ],
+    [
+        [
+            "Meltzer et al",
+            "3. Study\npopulation is\nunclear\n4. Study\npopulation not\nrepresentative\nof intended use",
+            "3. Not",
+            "",
+            "",
+            ""
+        ],
+        [
+            "(2016)3,",
+            null,
+            "intervention of",
+            null,
+            null,
+            null
+        ],
+        [
+            "",
+            null,
+            "interest",
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            "",
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Meltzer et al (2016)3,",
+            "3. Selection not",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "described",
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "Enomoto et al (2022)4,",
+            "Cohort",
+            "Japan",
+            "65 children (ages, 6 to 15 y)",
+            "Actigraphy",
+            "PSG"
+        ],
+        [
+            "",
+            null,
+            "",
+            "",
+            "algorithm",
+            ""
+        ]
+    ],
+    [
+        [
+            "O'Driscoll et al (2010)6,",
+            "Cohort",
+            "Australia",
+            "130 children ages 2 to 18 y",
+            "Actigraphy",
+            "PSG"
+        ]
+    ],
+    [
+        [
+            "Belanger et al (2013)8,",
+            "Cohort",
+            "Canada",
+            "12 children ages 2 to 5 y",
+            "Actigraphy",
+            "PSG"
+        ],
+        [
+            "",
+            null,
+            "",
+            "",
+            "algorithms",
+            ""
+        ]
+    ],
+    [
+        [
+            "Enomoto et al\n(2022)4,",
+            "92.95 \u00b1 6.32",
+            "63.88 \u00b1 35.82",
+            "91.04 \u00b1 4.94%",
+            "385.97 \u00b1 34.96"
+        ],
+        [
+            null,
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Low",
+            "0.94 \u00b1 0.06",
+            "0.51 \u00b1 0.20",
+            "0.87 \u00b1 0.08",
+            "NA"
+        ]
+    ],
+    [
+        [
+            "High",
+            "0.86 \u00b1 0.07",
+            "0.67 \u00b1 0.18",
+            "0.83 \u00b1 0.07",
+            "NA"
+        ]
+    ],
+    [
+        [
+            "O'Driscoll et al\n(2010)6,",
+            "82.2",
+            "50.9",
+            "-",
+            "-"
+        ],
+        [
+            null,
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Low",
+            "96.5 (94.4 to 98.8)",
+            "39.4 (15.5 to 67.3)",
+            "NA",
+            "424 (397 to 453)"
+        ]
+    ],
+    [
+        [
+            "High",
+            "90.1 (85.3 to 94.6)",
+            "68.9 (40.6 to 92.6)",
+            "NA",
+            "388 (358 to 417)"
+        ]
+    ],
+    [
+        [
+            "Belanger et al (2013)8,",
+            "Mean (SD)",
+            "Mean (SD)",
+            "Mean (SD), %",
+            "Mean (SD)"
+        ]
+    ],
+    [
+        [
+            "ACT80",
+            "93.4 (1.6)",
+            "537.3 (50.0)",
+            "91.4 (2.1)",
+            "537.3 (50.0)"
+        ]
+    ],
+    [
+        [
+            "Insana et al (2010)9,",
+            "Sens (Range), %",
+            "Spec (Range), %",
+            "Accuracy (Range), %",
+            ""
+        ]
+    ],
+    [
+        [
+            "Slow wave sleep",
+            "96.3 (73.1 to 100)",
+            "NA",
+            "NA",
+            "NA"
+        ]
+    ],
+    [
+        [
+            "Total sleep time",
+            "92.4 (79.4 to 97.7)",
+            "NA",
+            "NA",
+            "NA"
+        ]
+    ],
+    [
+        [
+            "Total sleep/total\nwake",
+            "NA",
+            "NA",
+            "89.6 (65.4 to 97.7)",
+            "NA"
+        ],
+        [
+            null,
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Insomnia disorder (adult)",
+            "To estimate sleep parameters",
+            "Conditional"
+        ]
+    ],
+    [
+        [
+            "Circadian rhythm sleep-wake",
+            "Assessment of patients",
+            "Conditional"
+        ],
+        [
+            "disorder (adult)",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "Suspected sleep-disordered",
+            "To estimate total sleep time during",
+            "Conditional"
+        ],
+        [
+            "breathing (adult)",
+            "recording, integrated with home sleep",
+            ""
+        ],
+        [
+            "",
+            "apnea test devices and in the absence of",
+            null
+        ],
+        [
+            null,
+            "alternative objective measurements of total",
+            null
+        ],
+        [
+            null,
+            "sleep time",
+            null
+        ]
+    ],
+    [
+        [
+            "Suspected insufficient sleep",
+            "To estimate total sleep time",
+            "Conditional"
+        ],
+        [
+            "syndrome (adult)",
+            "",
+            ""
+        ]
+    ],
+    [
+        [
+            "",
+            "Type",
+            "",
+            "",
+            "Code",
+            "",
+            "",
+            "Description",
+            ""
+        ],
+        [
+            "CPT\u00ae",
+            null,
+            null,
+            "95803",
+            null,
+            null,
+            "Actigraphy testing, recording, analysis, interpretation, and report\n(minimum of 72 hours to 14 consecutive days of recording)",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "Type",
+            "",
+            "",
+            "Code",
+            "",
+            "",
+            "Description",
+            ""
+        ],
+        [
+            "",
+            "HCPCS",
+            "",
+            "None",
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "Effective Date",
+            "",
+            "",
+            "Action",
+            ""
+        ],
+        [
+            "06/26/2009",
+            null,
+            null,
+            "New Policy Adoption",
+            null,
+            null
+        ],
+        [
+            "01/06/2012",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "08/06/2013",
+            null,
+            null,
+            "Policy revision without position change. Policy placed on No Further Routine\nLiterature Review status",
+            null,
+            null
+        ],
+        [
+            "05/29/2013",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "02/01/2017",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "11/01/2017",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "08/01/2018",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "08/01/2019",
+            null,
+            null,
+            "Policy revision without position change",
+            null,
+            null
+        ],
+        [
+            "08/01/2020",
+            null,
+            null,
+            "Annual review. Policy statement updated.",
+            null,
+            null
+        ],
+        [
+            "12/01/2020",
+            null,
+            null,
+            "No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "08/01/2021",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "08/01/2022",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ],
+        [
+            "08/01/2023",
+            null,
+            null,
+            "Annual review. No change to policy statement. Policy guidelines and literature\nreview updated.",
+            null,
+            null
+        ],
+        [
+            "08/01/2024",
+            null,
+            null,
+            "Annual review. Policy statement and guidelines updated.",
+            null,
+            null
+        ],
+        [
+            "08/01/2025",
+            null,
+            null,
+            "Annual review. No change to policy statement. Literature review updated.",
+            null,
+            null
+        ]
+    ],
+    [
+        [
+            "",
+            "POLICY STATEMENT\n(No changes)",
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            "",
+            "(No changes)",
+            null,
+            null,
+            null
+        ],
+        [
+            "",
+            "BEFORE",
+            null,
+            "",
+            "",
+            "AFTER"
+        ],
+        [
+            "Actigraphy 2.01.73\nPolicy Statement:\nI. Actigraphy is considered investigational when used as the sole\ntechnique to record and analyze body movement, including but not\nlimited to its use to evaluate sleep disorders.\nThis does not include the use of actigraphy as a component of portable\nsleep monitoring (see Policy Guidelines section).",
+            null,
+            null,
+            null,
+            "Actigraphy 2.01.73\nPolicy Statement:\nI. Actigraphy is considered investigational when used as the sole\ntechnique to record and analyze body movement, including but not\nlimited to its use to evaluate sleep disorders.\nThis does not include the use of actigraphy as a component of portable\nsleep monitoring (see Policy Guidelines section).",
+            null
+        ]
+    ]
+]

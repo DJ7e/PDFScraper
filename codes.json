@@ -1,0 +1,50 @@
+{
+    "https://www.blueshieldca.com/content/dam/bsca/en/provider/docs/medical-policies/Ablation-Perph-Nerves-Pain.pdf": {
+        "CPT": [
+            "64454",
+            "64624",
+            "64640"
+        ],
+        "HCPCS": [
+            "HCPCS",
+            "C9808",
+            "C9809"
+        ]
+    },
+    "https://www.blueshieldca.com/content/dam/bsca/en/provider/docs/medical-policies/Absorb-Nasal-Imp-TX-Nasal-Valve-Collapse.pdf": {
+        "CPT": [
+            "30468"
+        ],
+        "HCPCS": []
+    },
+    "https://www.blueshieldca.com/content/dam/bsca/en/provider/docs/medical-policies/Actigraphy.pdf": {
+        "CPT": [
+            "95803"
+        ],
+        "HCPCS": []
+    },
+    "https://www.blueshieldca.com/content/dam/bsca/en/provider/docs/medical-policies/Adiposed-StemCells-Autologous-Fat-Grafting-Breast.pdf": {
+        "CPT": [
+            "15769",
+            "15771",
+            "15772",
+            "19380",
+            "19499"
+        ],
+        "HCPCS": []
+    },
+    "https://www.blueshieldca.com/content/dam/bsca/en/provider/docs/medical-policies/Adjunctive-Tech-Barrett-Esophagus-Esophageal-Dysplasia.pdf": {
+        "CPT": [
+            "0108U",
+            "AMACR",
+            "CD45R",
+            "0114U",
+            "81479",
+            "88104",
+            "88305",
+            "88312",
+            "88361"
+        ],
+        "HCPCS": []
+    }
+}
